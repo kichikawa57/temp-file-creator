@@ -1,0 +1,42 @@
+{
+  "name": "temp-file-creator",
+  "version": "1.0.0",
+  "description": "A lightweight library for creating temporary test files of various formats",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "temp",
+    "temporary",
+    "files",
+    "testing",
+    "mock",
+    "pdf",
+    "png",
+    "jpeg",
+    "txt"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.19.11",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
